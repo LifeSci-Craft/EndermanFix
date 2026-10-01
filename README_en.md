@@ -1,5 +1,7 @@
 # EndermanFix-26.3 · Enderman Fix
 
+**Language / 语言:** **English** | [简体中文](README.md)
+
 **Unofficial port to Minecraft Java `26.3`** — stops endermen from picking up mushrooms, which fixes the entity-explosion / server-death problem caused by that behaviour.
 
 > **This is NOT the original author's repository.**
@@ -133,6 +135,12 @@ Results:
 - The 26.3 port (metadata, directory renames, advancement fixes, whitelist modernisation) was done by [Pau1am](https://github.com/Pau1am).
 - This port is shared **with attribution** so that servers still on 26.3 can keep using it. **If the original author wants this taken down, renamed, or taken over, contact me and I will act immediately.**
 - Since upstream declares no license, this repository does **not** attach a separate license to the original datapack content.
+
+---
+
+## Changelog
+
+See [CHANGELOG.md](CHANGELOG.md).
 
 ---
 

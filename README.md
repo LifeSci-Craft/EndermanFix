@@ -1,5 +1,7 @@
 # EndermanFix-26.3 · 末影人修复
 
+**语言 / Language:** **简体中文** | [English](README_en.md)
+
 **Minecraft Java 版 `26.3` 移植版** — 禁止末影人搬运蘑菇，修复由此引发的实体爆炸式增长（卡服）。
 
 > **本仓库不是原作者仓库。**
