@@ -7,11 +7,11 @@
 		"description": [
 			"",
 			{
-				"text": "Prevents endermans from picking up blocks.\n",
+				"text": "Prevents endermen from picking up mushrooms.\n",
 				"color": "yellow"
 			},
 			{
-				"text": "1.13 - 1.17.1 Compatible.",
+				"text": "26.3 - 26.4.1 Compatible.",
 				"color": "light_purple"
 			}
 		],
