@@ -1,7 +1,7 @@
 {
 	"pack": {
 		"min_format": 121,
-		"max_format": 121,
-		"description": [{"text":"The enderman fix-pack.\n","color": "yellow"},{"text":"1.13 - 26.3 Compatible.","color":"light_purple"}]
+		"max_format": 129,
+		"description": [{"text":"The enderman fix-pack.\n","color": "yellow"},{"text":"26.3 - 26.4.1 Compatible.","color":"light_purple"}]
 	}
 }

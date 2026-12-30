@@ -1,55 +1,23 @@
-# 更新记录 / Changelog
+# CHANGELOG
 
-> 一个数据包有两份这个文件：仓库根目录的 `CHANGELOG.md`（本文件），
-> 以及**每个包内自带的** `datapack/CHANGELOG-26.3.md` / `datapack-legacy-whitelist/CHANGELOG-26.3.md`
-> —— 后者会随 zip 一起分发，保证拿到包的人不用上网也能看到改了什么。
+本文件只保留最新一个版本的条目，完整历史见 [GitHub Releases](https://github.com/LifeSci-Craft/EndermanFix-26.3/releases)。
 
----
+## v1.1.0 - 2026-12-30
 
-## v1.0 — 2026-10-01
+### 变更
 
-**首个 26.3 移植版。**
+- 兼容范围扩展至 Minecraft Java `26.3 – 26.4.1`（两个版本的 `pack.mcmeta` 更新为 `min_format: 121`、`max_format: 129`，描述改为准确的版本范围 `26.3 - 26.4.1 Compatible.`）。
 
-### 移植基础
+### 修复
 
-- 上游：`linstar-fxt/EndermanFix`（最后更新 2021-08-04，`pack_format: 7`，声明支持 `1.13 – 1.17.1`）
+- 修正两个版本的 `datapacktree/advancement/antiendermangrief.json`：原描述仍写 `1.13 - 1.17.1 Compatible.` 与 `Prevents endermans from picking up blocks.`，现更正为 `Prevents endermen from picking up mushrooms.` 与 `26.3 - 26.4.1 Compatible.`。
 
-### 元数据
+### 打包与工程
 
-- `pack.mcmeta`：`pack_format: 7` → `min_format: 121` / `max_format: 121`
-- 描述文字：`1.13 - 1.17.1 Compatible.` → `1.13 - 26.3 Compatible.`
-
-### 目录结构（修复静默失效主因）
-
-- `data/minecraft/tags/blocks/` → `data/minecraft/tags/block/`
-- `data/datapacktree/advancements/` → `data/datapacktree/advancement/`
-
-### 进度文件（3 个：root / epicc / antiendermangrief）
-
-- `display.icon`：`{"item": "…"}` → `{"id": "…"}`（1.20.5+ 物品组件写法）
-- `root.json` 的 `background`：`minecraft:textures/block/black_concrete.png` → `minecraft:gui/advancements/backgrounds/stone`
-
-### 白名单
-
-- **新增 `datapack/`（推荐版）**：改用 26.3 原版 `#minecraft:enderman_holdable` 的完整内容，仅移除 4 种蘑菇
-  （`brown_mushroom` / `red_mushroom` / `crimson_fungus` / `warped_fungus`）。展开后 41 个方块。
-- **新增 `datapack-legacy-whitelist/`（保守版）**：逐字保留作者原 19 条硬编码白名单，只修目录名与元数据。展开后 35 个方块。
+- 从两个发布包内移除过时的 `CHANGELOG-26.3.md`；`README.md` 与 `README_en.md` 同步为通配符下载文件名、新组织链接与 `26.3 – 26.4.1` 兼容信息。
+- 已与 `26.4.1` 服务端 jar 内原版 `#minecraft:enderman_holdable`（共 45 方块）逐项核对，集合与 26.3 一致，无需增删方块条目。
 
 ### 验证
 
-- 原版 26.3 独立测试服冷启动：零报错、零警告。
-- 用 `execute if block <坐标> #minecraft:enderman_holdable` 对全部 45 个原版方块做全量比对：
-  推荐版**仅 4 种蘑菇**被判定为不可搬运，其余 41 个方块行为与原版一致。
-- 保守版与作者原始列表逐字节一致。
-
----
-
-## 版本号约定
-
-本仓库使用 `v<主>.<次>` 标记**移植版**版本，与上游原包的版本号无关
-（上游从未使用过版本号，只有 `1.13 - 1.17.1` 这样的兼容范围声明）。
-
-- 新的 Minecraft 版本适配、或数据包行为调整 → **次版本 +1**（如 `v1.0` → `v1.1`）
-- 纯文档 / 注释订正 → 三位版本（如 `v1.0.1`）
-
-更新时**不会覆盖旧文件**：Release 资产名带版本号，历史 zip 始终可下载。
+- 原版 Minecraft `26.4.1` 独立测试服冷启动零数据包报错/警告：推荐版实测放行 41/45（仅拦 4 种蘑菇），保守版放行 35/45。
+- 原版 Minecraft `26.3` 独立测试服回验通过：冷启动零数据包报错/警告，`dirt` 判定可搬运、`brown_mushroom` 判定不可搬运。
