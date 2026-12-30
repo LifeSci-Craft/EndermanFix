@@ -1,6 +1,6 @@
 # CHANGELOG
 
-本文件只保留最新一个版本的条目，完整历史见 [GitHub Releases](https://github.com/LifeSci-Craft/EndermanFix-26.3/releases)。
+本文件只保留最新一个版本的条目，完整历史见 [GitHub Releases](https://github.com/LifeSci-Craft/EndermanFix/releases)。
 
 ## v1.1.0 - 2026-12-30
 
