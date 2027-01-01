@@ -9,7 +9,8 @@ Unofficial Minecraft Java `26.3 – 26.4.1` port of EndermanFix. Stops endermen 
 ## Features
 
 - Removes the 4 mushrooms (`brown_mushroom`, `red_mushroom`, `crimson_fungus`, `warped_fungus`) from `#minecraft:enderman_holdable`.
-- Fixes upstream legacy plural directories (`tags/blocks` -> `tags/block`, `advancements` -> `advancement`) and advancement icon syntax so the pack loads cleanly on 26.x.
+- Fixes upstream legacy plural directories (`tags/blocks` -> `tags/block`) so the pack loads cleanly on 26.x.
+- Removes the upstream `datapacktree` cosmetic advancements and stale packaged `README.md`, and adds a `#minecraft:load` log line via `say` on server startup and `/reload`.
 - Ships two variants (**install only one**):
 
 | Variant | Asset | Description | Expanded blocks |
@@ -36,7 +37,7 @@ Use the recommended variant unless you specifically want to block `mud`, `moss_b
 ## Notes
 
 - Do not install both variants together; both override `minecraft:enderman_holdable`.
-- The `datapacktree` advancements are cosmetic only, with no rewards or gameplay impact.
+- The load message uses vanilla `say`: on server startup it appears only in the console log, and on `/reload` online players will also see it once (vanilla `#minecraft:load` runs with suppressed output and has no op-only selector).
 - See [CHANGELOG.md](CHANGELOG.md) for the latest release notes and [GitHub Releases](../../releases) for full history.
 
 ## License & Credits

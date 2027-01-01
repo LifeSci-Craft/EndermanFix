@@ -9,7 +9,8 @@ Minecraft Java `26.3 – 26.4.1` 移植版数据包（非官方）。禁止末�
 ## 功能
 
 - 从 `#minecraft:enderman_holdable` 移除 4 种蘑菇（`brown_mushroom`、`red_mushroom`、`crimson_fungus`、`warped_fungus`）。
-- 修正上游旧复数目录名（`tags/blocks` -> `tags/block`、`advancements` -> `advancement`）与旧进度图标字段，避免 26.x 静默失效或加载报错。
+- 修正上游旧复数目录名（`tags/blocks` -> `tags/block`），避免 26.x 静默失效。
+- 移除原包的 `datapacktree` 装饰进度组与包内旧版 `README.md`，新增 `#minecraft:load` 加载日志（开服与 `/reload` 时通过 `say` 输出一行加载信息）。
 - 提供两个版本（**二选一安装**）：
 
 | 版本 | 资产文件名 | 说明 | 展开方块数 |
@@ -36,7 +37,7 @@ Minecraft Java `26.3 – 26.4.1` 移植版数据包（非官方）。禁止末�
 ## 注意
 
 - 不要同时安装推荐版与保守版，二者都会覆盖 `minecraft:enderman_holdable`。
-- `datapacktree` 进度组仅为装饰用途，无奖励且不影响玩法。
+- 加载提示通过原版 `say` 输出；开服时仅在后台日志可见，游戏内 `/reload` 时所有在线玩家也会看到一次（原版 `#minecraft:load` 处于静默上下文，且目标选择器无 OP 过滤）。
 - 变更记录见 [CHANGELOG.md](CHANGELOG.md)（完整历史见 [GitHub Releases](../../releases)）。
 
 ## 许可与致谢
