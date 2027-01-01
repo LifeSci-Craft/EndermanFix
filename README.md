@@ -14,8 +14,8 @@ Minecraft Java `26.3 – 26.4.1` 移植版数据包（非官方）。禁止末�
 
 | 版本 | 资产文件名 | 说明 | 展开方块数 |
 |---|---|---|---|
-| 推荐版（`datapack/`） | `EndermanFix-*-v*.zip` | 基于 26.3 – 26.4.1 原版标签引用，仅移除 4 种蘑菇 | 41（原版 45 - 4） |
-| 保守版（`datapack-legacy-whitelist/`） | `EndermanFix-*-v*-legacy-whitelist.zip` | 保留上游 1.13 硬编码 19 条列表 | 35 |
+| 推荐版（`datapack/`） | `EndermanFix-v*.zip` | 基于 26.3 – 26.4.1 原版标签引用，仅移除 4 种蘑菇 | 41（原版 45 - 4） |
+| 保守版（`datapack-legacy-whitelist/`） | `EndermanFix-v*-legacy-whitelist.zip` | 保留上游 1.13 硬编码 19 条列表 | 35 |
 
 推荐安装推荐版，保留 `mud`、`moss_block`、`pale_moss_block`、`rooted_dirt`、`muddy_mangrove_roots`、`cactus_flower` 等 6 种原版可搬运方块。
 

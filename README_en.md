@@ -14,8 +14,8 @@ Unofficial Minecraft Java `26.3 – 26.4.1` port of EndermanFix. Stops endermen 
 
 | Variant | Asset | Description | Expanded blocks |
 |---|---|---|---|
-| Recommended (`datapack/`) | `EndermanFix-*-v*.zip` | Uses 26.3 – 26.4.1 vanilla tag references minus the 4 mushrooms | 41 (vanilla 45 - 4) |
-| Legacy (`datapack-legacy-whitelist/`) | `EndermanFix-*-v*-legacy-whitelist.zip` | Keeps the 19 hard-coded entries from 1.13 | 35 |
+| Recommended (`datapack/`) | `EndermanFix-v*.zip` | Uses 26.3 – 26.4.1 vanilla tag references minus the 4 mushrooms | 41 (vanilla 45 - 4) |
+| Legacy (`datapack-legacy-whitelist/`) | `EndermanFix-v*-legacy-whitelist.zip` | Keeps the 19 hard-coded entries from 1.13 | 35 |
 
 Use the recommended variant unless you specifically want to block `mud`, `moss_block`, `pale_moss_block`, `rooted_dirt`, `muddy_mangrove_roots`, and `cactus_flower` as well.
 
