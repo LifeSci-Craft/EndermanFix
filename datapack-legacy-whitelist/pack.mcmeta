@@ -1,7 +1,0 @@
-{
-	"pack": {
-		"min_format": 121,
-		"max_format": 129,
-		"description": [{"text":"The enderman fix-pack (legacy whitelist).\n","color": "yellow"},{"text":"26.3 - 26.4.1 Compatible.","color":"light_purple"}]
-	}
-}
