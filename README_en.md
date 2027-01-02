@@ -8,21 +8,13 @@ Unofficial Minecraft Java `26.3 – 26.4.1` port of EndermanFix. Stops endermen 
 
 ## Features
 
-- Removes the 4 mushrooms (`brown_mushroom`, `red_mushroom`, `crimson_fungus`, `warped_fungus`) from `#minecraft:enderman_holdable`.
+- Removes the 4 mushrooms/fungi (`brown_mushroom`, `red_mushroom`, `crimson_fungus`, `warped_fungus`) from `#minecraft:enderman_holdable` while keeping the other 41 vanilla holdable blocks via 26.3 – 26.4.1 tag references (vanilla 45 − 4, keeping `mud`, `moss_block`, `pale_moss_block`, `rooted_dirt`, `muddy_mangrove_roots`, `cactus_flower`, etc.).
 - Fixes upstream legacy plural directories (`tags/blocks` -> `tags/block`) so the pack loads cleanly on 26.x.
 - Removes the upstream `datapacktree` cosmetic advancements and stale packaged `README.md`, and adds a `#minecraft:load` log line via `say` on server startup and `/reload`.
-- Ships two variants (**install only one**):
-
-| Variant | Asset | Description | Expanded blocks |
-|---|---|---|---|
-| Recommended (`datapack/`) | `EndermanFix-v*.zip` | Uses 26.3 – 26.4.1 vanilla tag references minus the 4 mushrooms | 41 (vanilla 45 - 4) |
-| Legacy (`datapack-legacy-whitelist/`) | `EndermanFix-v*-legacy-whitelist.zip` | Keeps the 19 hard-coded entries from 1.13 | 35 |
-
-Use the recommended variant unless you specifically want to block `mud`, `moss_block`, `pale_moss_block`, `rooted_dirt`, `muddy_mangrove_roots`, and `cactus_flower` as well.
 
 ## Installation
 
-1. Download one variant zip from [Releases](../../releases);
+1. Download `EndermanFix-v*.zip` from [Releases](../../releases);
 2. Place it in `saves/<world>/datapacks/` (or `<server root>/world/datapacks/`);
 3. Run `/reload` or confirm with `datapack list`.
 
@@ -36,7 +28,6 @@ Use the recommended variant unless you specifically want to block `mud`, `moss_b
 
 ## Notes
 
-- Do not install both variants together; both override `minecraft:enderman_holdable`.
 - The load message uses vanilla `say`: on server startup it appears only in the console log, and on `/reload` online players will also see it once (vanilla `#minecraft:load` runs with suppressed output and has no op-only selector).
 - See [CHANGELOG.md](CHANGELOG.md) for the latest release notes and [GitHub Releases](../../releases) for full history.
 
